@@ -1112,6 +1112,10 @@ a.nav-link-primary-inactive {
 /* -------------------------------------------------------------------------- */
 
 .footer-global {
+  position: fixed;
+  left: 0;
+  bottom: 0%;
+  width: 100%;
   display: grid;
   grid-template-columns: 1fr; /* Single column layout */
   grid-gap: 3rem; /* Consistent spacing between sections */
