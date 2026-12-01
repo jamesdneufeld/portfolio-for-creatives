@@ -1370,6 +1370,11 @@ a.nav-link-primary-inactive {
   position: relative;
 }
 
+.portfolio-details {
+  width: 100%;
+  max-width: 100%;
+}
+
 /* Needed to position the overlay */
 /*
 
