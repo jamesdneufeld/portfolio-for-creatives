@@ -9,11 +9,12 @@
 .has-image-trail {
   position: relative;
   overflow: hidden;
+  isolation: isolate;
 }
 
-/* NAVIGATION ABOVE TRAIL */
+/* TEXT ABOVE TRAIL */
 
-.hero-header {
+.has-image-trail > *:not(.trail-img) {
   position: relative;
   z-index: 1;
 }
@@ -22,7 +23,7 @@
 
 .trail-img {
   position: absolute;
-  z-index: 0;
+  z-index: -1;
   display: block;
   pointer-events: none;
   user-select: none;

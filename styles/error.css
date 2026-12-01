@@ -1,12 +1,12 @@
 /* ------------------------------------------------------------------- */
 /* Error 404 Glitch                                                    */
-/* Animated glitch text for the .error-404 heading on 404.html.        */
+/* Animated glitch text for the .error-effect heading on 404.html.        */
 /* Depends on --color-gradient-hero in style.css.                      */
 /* Safely delete this file if you are not using this effect.           */
 /* ------------------------------------------------------------------- */
 
 /* Error 404 text with gradient and glitch */
-.error-404 {
+.error-effect {
   font-size: 2rem;
   background: var(--color-gradient-hero);
   -webkit-background-clip: text;
@@ -21,8 +21,8 @@
 }
 
 /* Pseudo-elements for RGB splitting */
-.error-404::before,
-.error-404::after {
+.error-effect::before,
+.error-effect::after {
   content: "404";
   position: absolute;
   top: 0;
@@ -35,14 +35,14 @@
 }
 
 /* Red channel */
-.error-404::before {
+.error-effect::before {
   clip-path: inset(0 66% 0 0);
   animation: glitch-red 0.4s infinite;
   transform: translate(-4px, 0);
 }
 
 /* Cyan channel */
-.error-404::after {
+.error-effect::after {
   clip-path: inset(0 0 0 33%);
   animation: glitch-cyan 0.4s infinite;
   transform: translate(4px, 0);

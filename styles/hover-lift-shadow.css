@@ -1,0 +1,17 @@
+/* Base state (Specificity: 0, 1, 0) */
+.hover-lift-shadow {
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Hover & focus state (Specificity: 0, 2, 0) */
+.hover-lift-shadow:hover,
+.hover-lift-shadow:focus-within {
+  /* Move right and up */
+  transform: translate(0.5rem, -0.5rem);
+
+  /* Shadow stays in the card's original 0, 0 footprint */
+  box-shadow: -0.5rem 0.5rem 0 rgba(0, 0, 0, 0.25);
+}

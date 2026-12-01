@@ -101,6 +101,12 @@
 /* Adds a responsive project gallery. */
 @import url("responsive-project-gallery.css");
 
+/* Adds an optional infinite rotation effect. */
+@import url("infinite-rotation.css");
+
+/* Adds an optional hover effect that lifts a card and leaves a shadow behind. */
+@import url("hover-lift-shadow.css");
+
 /* 
 ██    ██  █████  ██████  ██  █████  ██████  ██      ███████ ███████ 
 ██    ██ ██   ██ ██   ██ ██ ██   ██ ██   ██ ██      ██      ██      
@@ -175,7 +181,7 @@
   --color-nav-arrow-stroke-hover: #000;
   /* Components */
   --color-bg-full-width: #f5f5f5;
-  --color-bg-project-description: #f5f5f5;
+  --color-bg-project-container: #f5f5f5;
   --color-bg-sidebar-project: yellowgreen;
   --color-bg-sidebar-work: #f5f5f5;
   --color-gradient-hero: linear-gradient(90deg, #ff00ff, #00ffff);
@@ -198,6 +204,7 @@
   --radius-lg: 2rem; /* Large decorative elements */
   --radius-full: 50%; /* Circles/pills */
   /* Padding Scale */
+  --padding-none: 0; /* No padding */
   --padding-tiny: 0.5rem; /* Micro-spacing: icon padding, toggle switches */
   --padding-small: 1rem; /* Compact spacing: mobile buttons, form tags */
   --padding-medium: 2rem; /* Standard spacing: desktop buttons, card content */
@@ -348,76 +355,6 @@ svg {
 /* Rotates the element slightly on hover – adds a playful effect */
 .rotate:hover {
   transform: rotate(4deg);
-}
-
-/* -------------------------------- */
-/* Padding Utilities (Mobile First) */
-/* -------------------------------- */
-
-.padding-tiny {
-  padding: var(--padding-tiny);
-}
-.padding-small {
-  padding: var(--padding-small);
-}
-.padding-medium {
-  padding: var(--padding-small); /* smaller, mobile-safe default */
-}
-.padding-large {
-  padding: var(--padding-small); /* smaller, mobile-safe default */
-}
-.padding-jumbo {
-  padding: var(--padding-small); /* smaller, mobile-safe default */
-}
-.padding-ultra {
-  padding: var(--padding-small); /* smaller, mobile-safe default */
-}
-
-/* --------------------------------- */
-/* Flex Gap Utilities (Mobile First) */
-/* --------------------------------- */
-
-.gap-tiny {
-  gap: var(--gap-tiny);
-}
-.gap-small {
-  gap: var(--gap-small);
-}
-.gap-medium {
-  gap: var(--gap-small); /* smaller, mobile-safe default */
-}
-.gap-large {
-  gap: var(--gap-small); /* smaller, mobile-safe default */
-}
-.gap-jumbo {
-  gap: var(--gap-small); /* smaller, mobile-safe default */
-}
-.gap-ultra {
-  gap: var(--gap-small); /* smaller, mobile-safe default */
-}
-
-/* ------------------------------ */
-/* Border Radius Shortcuts        */
-/* ------------------------------ */
-
-/* Small interactive elements (buttons, inputs) */
-.rounded-small {
-  border-radius: var(--radius-sm);
-}
-
-/* Default containers (cards, dropdowns) */
-.rounded-medium {
-  border-radius: var(--radius-md);
-}
-
-/* Large decorative elements (modals, banners) */
-.rounded-large {
-  border-radius: var(--radius-lg);
-}
-
-/* Perfect circles (avatars, icons) */
-.rounded-full {
-  border-radius: var(--radius-full);
 }
 
 /* ---------------------------------------- */
@@ -575,10 +512,6 @@ sup {
 .full-width-text {
   width: 100%;
   padding: var(--padding-small);
-}
-
-.no-padding {
-  padding: 0;
 }
 
 /* Highlighted text — great for emphasis */
@@ -764,6 +697,11 @@ a.button:hover {
   display: flex;
   flex-direction: column;
 }
+
+.full-height {
+  min-height: 100vh; /* Takes up all of the screen height */
+}
+
 .hero-header {
   min-height: 6rem; /* Space reserved for logo + nav */
 }
@@ -850,7 +788,7 @@ a.button:hover {
 
 .full-width-section {
   width: 100%;
-  min-height: 80vh; /* Takes up most of the screen height */
+  min-height: 60vh; /* Takes up over half of the screen height */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -897,11 +835,9 @@ a.button:hover {
   align-items: flex-start;
   justify-content: center;
   padding: var(--padding-small);
-  margin-bottom: 1rem;
 }
 .section-item {
   padding: var(--padding-small);
-  margin: 0;
 }
 
 /* 
@@ -1271,7 +1207,7 @@ a.button:hover {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  margin-bottom: 1rem; /* Space below the image */
+  gap: var(--gap-small);
 }
 
 /* Container for project description */
@@ -1280,9 +1216,11 @@ a.button:hover {
   align-items: flex-start;
   justify-content: flex-start;
   flex-direction: column;
-  background: var(--color-bg-project-description);
-  padding: var(--padding-small);
   width: 100%;
+
+  gap: var(--gap-large);
+  background: var(--color-bg-project-container);
+  padding: var(--padding-small);
   margin-bottom: 1rem; /* Space below the description */
 }
 
@@ -1429,7 +1367,7 @@ a.button:hover {
 }
 
 .hero-headline-clean {
-  font-size: 6rem;
+  font-size: 3rem;
   color: var(--color-hero-clean);
   text-transform: uppercase;
 }
@@ -1454,19 +1392,14 @@ a.button:hover {
 /* A great 404 page is a chance to leave a memorable impression when visitors land on a page that doesn't exist. Consider customizing this page to be more engaging, humorous, or on-brand with your site. Check out error.css for the gradient and glitch effect. */
 
 .error-headline-wrapper {
-  width: 85%;
+  width: 100%;
   display: flex;
   flex-direction: column;
   flex: 1;
+  gap: 6rem;
   align-items: center;
   justify-content: center;
   padding: var(--padding-small);
-  text-align: center;
-  margin: 0 auto;
-}
-
-.error-page-animation {
-  width: 25rem;
 }
 
 /*
@@ -1499,6 +1432,98 @@ to keep your styles reusable and consistent.
 */
 
 .play-sketchbook-page {
+}
+
+/*
+
+██    ██ ████████ ██ ██      ██ ████████ ██    ██       
+██    ██    ██    ██ ██      ██    ██     ██  ██        
+██    ██    ██    ██ ██      ██    ██      ████         
+██    ██    ██    ██ ██      ██    ██       ██          
+ ██████     ██    ██ ███████ ██    ██       ██          
+                                                        
+                                                        
+ ██████ ██       █████  ███████ ███████ ███████ ███████ 
+██      ██      ██   ██ ██      ██      ██      ██      
+██      ██      ███████ ███████ ███████ █████   ███████ 
+██      ██      ██   ██      ██      ██ ██           ██ 
+ ██████ ███████ ██   ██ ███████ ███████ ███████ ███████ 
+                                                        
+                                                                                                                    
+*/
+
+/* -------------------------------- */
+/* Padding Utilities (Mobile First) */
+/* -------------------------------- */
+
+.padding-none {
+  padding: var(--padding-none);
+}
+
+.padding-tiny {
+  padding: var(--padding-tiny);
+}
+.padding-small {
+  padding: var(--padding-small);
+}
+.padding-medium {
+  padding: var(--padding-small); /* smaller, mobile-safe default */
+}
+.padding-large {
+  padding: var(--padding-small); /* smaller, mobile-safe default */
+}
+.padding-jumbo {
+  padding: var(--padding-small); /* smaller, mobile-safe default */
+}
+.padding-ultra {
+  padding: var(--padding-small); /* smaller, mobile-safe default */
+}
+
+/* --------------------------------- */
+/* Flex Gap Utilities (Mobile First) */
+/* --------------------------------- */
+
+.gap-tiny {
+  gap: var(--gap-tiny); /* mobile-safe default */
+}
+.gap-small {
+  gap: var(--gap-small); /* mobile-safe default */
+}
+.gap-medium {
+  gap: var(--gap-small); /* smaller, mobile-safe default */
+}
+.gap-large {
+  gap: var(--gap-small); /* smaller, mobile-safe default */
+}
+.gap-jumbo {
+  gap: var(--gap-small); /* smaller, mobile-safe default */
+}
+.gap-ultra {
+  gap: var(--gap-small); /* smaller, mobile-safe default */
+}
+
+/* ------------------------------ */
+/* Border Radius Shortcuts        */
+/* ------------------------------ */
+
+/* Small interactive elements (buttons, inputs) */
+.rounded-small {
+  border-radius: var(--radius-sm);
+}
+
+/* Default containers (cards, dropdowns) */
+.rounded-medium {
+  border-radius: var(--radius-md);
+}
+
+/* Large decorative elements (modals, banners) */
+.rounded-large {
+  border-radius: var(--radius-lg);
+}
+
+/* Perfect circles (avatars, icons) */
+.rounded-full {
+  border-radius: var(--radius-full);
 }
 
 /*
@@ -1555,7 +1580,7 @@ to keep your styles reusable and consistent.
   /* ------------------------------------ */
 
   h1 {
-    font-size: 4.125rem;
+    font-size: 3.125rem;
   }
 
   h2 {
@@ -1576,6 +1601,10 @@ to keep your styles reusable and consistent.
 
   h6 {
     font-size: 0.8;
+  }
+
+  .hero-headline-clean {
+    font-size: 6rem;
   }
 
   /* ----------------------------- */
@@ -1605,6 +1634,12 @@ to keep your styles reusable and consistent.
   /* Flex Gap Utilities (Desktop)  */
   /* ----------------------------- */
 
+  .gap-tiny {
+    gap: var(--gap-tiny);
+  }
+  .gap-small {
+    gap: var(--gap-small);
+  }
   .gap-medium {
     gap: var(--gap-medium);
   }
@@ -1637,20 +1672,21 @@ to keep your styles reusable and consistent.
   }
 
   .hero-headline-wrapper {
-    padding-top: var(--padding-jumbo);
-    padding-bottom: var(--padding-jumbo);
-    padding-left: var(--padding-ultra);
-    padding-right: var(--padding-ultra);
-  }
-  .error-headline-wrapper {
-    padding-top: var(--padding-small);
-    padding-bottom: var(--padding-small);
+    padding-top: var(--padding-medium);
+    padding-bottom: var(--padding-medium);
     padding-left: var(--padding-ultra);
     padding-right: var(--padding-ultra);
   }
 
-  .error-404 {
-    font-size: 5rem;
+  .error-page-title {
+    font-size: 4rem;
+  }
+
+  .error-headline-wrapper {
+    padding-top: var(--padding-medium);
+    padding-bottom: var(--padding-medium);
+    padding-left: var(--padding-ultra);
+    padding-right: var(--padding-ultra);
   }
 
   /* Work Page Grid for Large Devices */
@@ -1714,7 +1750,7 @@ to keep your styles reusable and consistent.
   }
 
   .section-container {
-    width: 80%; /* Adjust this width for larger screens if needed */
+    width: 100%; /* Adjust this width for larger screens if needed */
     flex-direction: row;
   }
 
@@ -1796,15 +1832,6 @@ to keep your styles reusable and consistent.
 
   .work-details {
     width: 75%;
-  }
-
-  /* Section Item Desktop Margin */
-  .section-item {
-    margin: 1rem;
-  }
-
-  .no-padding {
-    padding: 0;
   }
 }
 
