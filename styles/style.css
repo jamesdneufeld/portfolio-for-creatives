@@ -1361,49 +1361,16 @@ a.nav-link-primary-inactive {
 ██       ██████  ██   ██    ██    ██       ██████  ███████ ██  ██████  
   */
 
-/* The Modal (background) */
-.modal {
-  display: flex;
-  position: fixed; /* Stay inxx place */
-  height: 100%;
-  max-height: 90;
-  z-index: 1; /* Sit on top */
-  padding-top: 20%; /* Location of the box */
-  overflow: auto; /* Enable scroll if needed */
-  background-color: rgb(0, 0, 0); /* Fallback color */
-  background-color: rgba(0, 0, 0, 0.4); /* Black w/ opacity */
+.portfolio-page {
+  background: #080808;
+}
+.portfolio-page-grid-item {
+  width: 100%;
+  height: auto;
+  position: relative;
 }
 
-#myBtn {
-  max-width: 40%;
-  min-width: 40%;
-
-  display: grid;
-}
-
-/* Modal Content */
-.modal-content {
-  background-color: #00000070;
-  background-blend-mode: multiply;
-  background-size: cover;
-  margin: auto;
-}
-
-/* The Close Button */
-.close {
-  color: #b2ff7c;
-  float: right;
-  font-size: 4rem;
-  font-weight: bold;
-}
-
-.close:hover,
-.close:focus {
-  color: #000;
-  text-decoration: none;
-  cursor: pointer;
-}
-
+/* Needed to position the overlay */
 /*
 
 ██████  ██       ██████   ██████      ██ ██████  ███████ ███████ ██    ██ ███    ███ ███████ 
