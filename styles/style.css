@@ -686,25 +686,31 @@ a.nav-link-primary-inactive {
 /* Background images */
 
 .overlay01 {
-  background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_carbonization_pibling-productions_case-study.png);
-}
-
-.overlay02 {
+  /* Criss Cross Castle */
   background-image: url();
 }
 
+.overlay02 {
+  /* Carbonization */
+  background-image: url(./assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_carbonization_pibling-productions_case-study.png);
+}
+
 .overlay1 {
+  /* All that was taken */
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_all-that-was-taken_capstone-repatriation_case-study_title.jpg);
 }
 .overlay2 {
+  /* Trail Mixers */
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_trail-mixers-splash-art_project-cover.jpg);
   background-position: bottom center;
 }
 .overlay3 {
+  /* Goblin Shark */
   background-image: url(../assets/work-page-images/andy-ukkop-poystila_goblin-shark-character-design_.jpg);
 }
 
 .overlay4 {
+  /* Bladerunner */
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_character-design-bladerunner-dellarte_case-study_TITLE.png);
 }
 
@@ -731,7 +737,7 @@ a.nav-link-primary-inactive {
   position: relative;
   z-index: -1;
   border-left: 2px solid black;
-  background-image: url(../assets/rotating-background-image/andy-ukkop-poystila_rotating-background_07.jpg);
+  background-image: url(../assets/portfolio-img/andy-ukkop-poystila_game_artist_illustrator_portfolio_01.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
@@ -1132,8 +1138,10 @@ a.nav-link-primary-inactive {
   grid-gap: 3rem; /* Consistent spacing between sections */
   min-height: auto; /* Allows footer to expand based on content, no fixed height */
   background: var(--color-bg-footer); /* Using CSS variable for theming */
-  padding: var(--padding-small); /* Internal spacing */
-
+  padding-top: 5px;
+  padding-left: var(--padding-small);
+  padding-right: var(--padding-small);
+  padding-bottom: var(--padding-small);
   /* Note: Using 'fr' units ensures proper scaling across devices */
 }
 
