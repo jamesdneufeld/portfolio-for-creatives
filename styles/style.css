@@ -660,6 +660,8 @@ a.nav-link-primary-inactive {
   border-color: #fff;
 }
 /* A hidden full-screen overlay */
+.overlay01,
+.overlay02,
 .overlay1,
 .overlay2,
 .overlay3,
@@ -682,6 +684,15 @@ a.nav-link-primary-inactive {
 }
 
 /* Background images */
+
+.overlay01 {
+  background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_carbonization_pibling-productions_case-study.png);
+}
+
+.overlay02 {
+  background-image: url();
+}
+
 .overlay1 {
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_all-that-was-taken_capstone-repatriation_case-study_title.jpg);
 }
