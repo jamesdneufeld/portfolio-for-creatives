@@ -636,6 +636,13 @@ a.nav-link-primary-inactive {
   -webkit-text-stroke-color: var(--color-nav-arrow-stroke-hover);
 }
 
+/* ----------------- UNDER CONSTRUCTION GIFCITIES LINK --------------------     */
+
+.construction {
+  z-index: index + 1;
+  transform: rotate(-0.06turn);
+}
+
 /* 
 
 ██   ██ ███████ ██████   ██████  
@@ -660,15 +667,15 @@ a.nav-link-primary-inactive {
   border-color: #fff;
 }
 /* A hidden full-screen overlay */
-.overlay01,
-.overlay02,
 .overlay1,
 .overlay2,
 .overlay3,
 .overlay4,
 .overlay5,
 .overlay6,
-.overlay7 {
+.overlay7,
+.overlay8,
+.overlay9 {
   position: absolute;
   display: none;
   top: 0;
@@ -685,44 +692,44 @@ a.nav-link-primary-inactive {
 
 /* Background images */
 
-.overlay01 {
+.overlay1 {
   /* Criss Cross Castle */
   background-image: url();
 }
 
-.overlay02 {
+.overlay2 {
   /* Carbonization */
-  background-image: url(./assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_carbonization_pibling-productions_case-study.png);
+  background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_carbonization_pibling-productions_case-study.jpg);
 }
 
-.overlay1 {
+.overlay3 {
   /* All that was taken */
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_all-that-was-taken_capstone-repatriation_case-study_title.jpg);
 }
-.overlay2 {
+.overlay4 {
   /* Trail Mixers */
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_trail-mixers-splash-art_project-cover.jpg);
   background-position: bottom center;
 }
-.overlay3 {
+.overlay5 {
   /* Goblin Shark */
   background-image: url(../assets/work-page-images/andy-ukkop-poystila_goblin-shark-character-design_.jpg);
 }
 
-.overlay4 {
+.overlay6 {
   /* Bladerunner */
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_character-design-bladerunner-dellarte_case-study_TITLE.png);
 }
-
-.overlay5 {
+/* Stay Energized */
+.overlay7 {
   background-image: url(../assets/work-page-images/237_AndyPoystila_ParticipactionGIF.gif);
 }
-
-.overlay6 {
+/* Road Back Home */
+.overlay8 {
   background-image: url(../assets/work-page-images/andy-ukko-poystila-portfolio-vancouver-illustration-vis-dev-game-design_the-road-back-home_truth-and-reconcilliation_case-study.jpg);
 }
-
-.overlay7 {
+/* Capilano Courier */
+.overlay9 {
   background-image: url(../assets/);
 }
 
@@ -1137,16 +1144,15 @@ a.nav-link-primary-inactive {
 /* -------------------------------------------------------------------------- */
 
 .footer-global {
-  position: fixed;
-  left: 0;
+  left: 0%;
   bottom: 0%;
   width: 100%;
   display: grid;
   grid-template-columns: 1fr; /* Single column layout */
-  grid-gap: 3rem; /* Consistent spacing between sections */
+  grid-gap: 1rem; /* Consistent spacing between sections */
   min-height: auto; /* Allows footer to expand based on content, no fixed height */
   background: var(--color-bg-footer); /* Using CSS variable for theming */
-  padding-top: 1fr;
+  padding-top: 1%;
   padding-left: var(--padding-small);
   padding-right: var(--padding-small);
   padding-bottom: var(--padding-small);
