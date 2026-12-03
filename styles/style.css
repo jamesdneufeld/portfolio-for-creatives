@@ -1031,21 +1031,20 @@ a.nav-link-primary-inactive {
 /* The grid has 3 main sections: an image, text, and footer.                   */
 /* -------------------------------------------------------------------------- */
 
-.about-rainbow-link {
+#rainbow-link {
   /* Define the gradient background */
-  background-image: linear-gradient(
+  background: linear-gradient(
     to right,
-    red,
-    orange,
-    yellow,
-    green,
-    blue,
-    indigo,
+    rgb(255, 123, 123),
+    rgb(255, 209, 124),
+    rgb(255, 255, 122),
+    rgb(135, 255, 135),
+    rgb(129, 194, 255),
+    rgb(200, 122, 255),
     violet
   );
   /* Clip the background to the text */
   -webkit-background-clip: text; /* For WebKit browsers (Chrome, Safari) */
-  background-clip: text;
 
   /* Make the text color transparent to reveal the background gradient */
   color: transparent;
@@ -1075,32 +1074,41 @@ a.nav-link-primary-inactive {
 /* RANDOMIZER CSS */
 
 /* Logo Image Array Start */
-.random-img-container {
+#random-logo-container {
   width: 10rem;
   min-height: 8rem;
   background-size: contain;
   background-repeat: no-repeat;
+  background-position: left center;
 }
 
-.img-version-1 {
-  background-image: url(/assets/about/aboutfisheyes-andy-ukko-poystila_0000_IMG_4598.png);
+/* Logo Image Array */
+.logo-version-1 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_1.png");
 }
 
-.img-version-2 {
-  background-image: url(/assets/about/aboutfisheyes-andy-ukko-poystila_0001_IMG_4304.png);
+.logo-version-2 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_2.png");
 }
 
-.img-version-3 {
-  background-image: url(/assets/about/aboutfisheyes-andy-ukko-poystila_0002_IMG_3119.png);
+.logo-version-3 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_3.png");
 }
 
-.img-version-4 {
-  background-image: url(/assets/about/aboutfisheyes-andy-ukko-poystila_0003_IMG_3087.png);
+.logo-version-4 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_4.png");
 }
 
-.img-version-5 {
-  background-image: url(/assets/about/aboutfisheyes-andy-ukko-poystila_0004_IMG_3077.png);
+.logo-version-5 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_5.png");
 }
+.logo-version-6 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_6.png");
+}
+.logo-version-7 {
+  background-image: url("../assets/about/aboutfisheyes-andy-ukko-poystila_7.png");
+}
+
 /* Logo Image Array End */
 
 .about-bio {
@@ -1138,7 +1146,7 @@ a.nav-link-primary-inactive {
   grid-gap: 3rem; /* Consistent spacing between sections */
   min-height: auto; /* Allows footer to expand based on content, no fixed height */
   background: var(--color-bg-footer); /* Using CSS variable for theming */
-  padding-top: 5px;
+  padding-top: 1fr;
   padding-left: var(--padding-small);
   padding-right: var(--padding-small);
   padding-bottom: var(--padding-small);

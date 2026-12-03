@@ -3,18 +3,20 @@ function randomImage(element) {
   // 	Array of Image classes
   const imageClasses = [
     [
-      "img-version-1",
-      "img-version-2",
-      "img-version-3",
-      "img-version-4",
-      "img-version-5",
+      "logo-version-1",
+      "logo-version-2",
+      "logo-version-3",
+      "logo-version-4",
+      "logo-version-5",
+      "logo-version-6",
+      "logo-version-7",
     ],
   ];
 
   // 	getting an array of images for each letter based on the id of the anchor element clicked
   let randomImageClasses;
   const elementID = element.getAttribute("id");
-  if (elementID === "img-1") {
+  if (elementID === "logo-1") {
     randomImageClasses = imageClasses[0];
   } else {
     randomImageClasses = imageClasses[1];

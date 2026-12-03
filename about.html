@@ -66,24 +66,27 @@
     </header>
 
     <ul class="about-grid">
-      <li class="about-photo">
-        <a class="about-rainbow-link" href="the-garden.html">
-          <figure id="random-about-container" class="about-image">
-            <img
-              src="assets/about/aboutfisheyes-andy-ukko-poystila_7.png"
-              alt="Photo of me"
-            />
-          </figure>
-        </a>
-      </li>
+      <!-- IMAGE RANDOMIZER HERE-->
+
+      <ul class="branding">
+        <li class="logo">
+          <a
+            href="/"
+            id="logo-1"
+            onclick="randomImage(this)"
+            onmouseover="randomImage(this)"
+          >
+            <div id="random-logo-container" class="logo-version-3"></div>
+          </a>
+        </li>
+      </ul>
+
       <li class="about-bio">
         <h2>About</h2>
         <p class="bio">
           Andy Ukko Poystila is a Salt Spring Island sprout currently growing in
           the
-          <a class="about-rainbow-link" href="the-garden.html">
-            <u>gardens</u></a
-          >
+          <a id="rainbow-link" href="the-garden.html"> <u>gardens</u></a>
           of Vancouver BC, Canada and happens to be an Illustrator and UI/UX
           Designer. He is currently working on his freelance projects and on
           himself when there is time to.
@@ -97,7 +100,6 @@
             width="100"
             height="400"
           />
-          <br />
 
           <a href="https://sprouthaven.com/project-stray-line" target="_blank">
             <img
@@ -138,6 +140,8 @@
               href="assets/about/andy-ukko-poystila_Resume-Graphic-Designer-Illustrator-Gamedesigner-IDEA-Student_IDEA-2026.pdf"
               ><u>Download full resumé here (PDF)</u></a
             >
+            <br />
+            <br />
           </li>
         </ul>
       </li>
@@ -304,5 +308,7 @@
         </ul>
       </li>
     </ul>
+
+    <script src="js/logo-randomizer.js"></script>
   </body>
 </html>
