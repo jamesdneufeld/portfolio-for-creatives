@@ -1075,11 +1075,11 @@ a.nav-link-primary-inactive {
 
 /* Logo Image Array Start */
 #random-logo-container {
-  width: 10rem;
-  min-height: 8rem;
+  width: 25rem;
+  min-height: 25rem;
   background-size: contain;
   background-repeat: no-repeat;
-  background-position: left center;
+  background-position: center;
 }
 
 /* Logo Image Array */
@@ -1870,6 +1870,14 @@ html {
   .about-grid {
     padding: var(--padding-jumbo);
     grid-template-columns: 1fr 2fr 1fr;
+  }
+
+  .about-stats {
+    padding: var(--padding-small);
+    background-color: rgba(138, 145, 123, 0.126);
+    grid-template-columns: 1fr 0fr 1fr;
+    border: solid, var(--color-nav-link-inactive);
+    border-radius: 20px;
   }
 
   .about-photo {
