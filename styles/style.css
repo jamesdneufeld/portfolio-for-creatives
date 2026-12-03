@@ -1659,7 +1659,30 @@ html {
   filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#FFFFFF", endColorstr="#000000", GradientType=0);
   /* Gradient Nav End */
 }
+/*
 
+██████  ██       █████  ██    ██ 
+██   ██ ██      ██   ██  ██  ██  
+██████  ██      ███████   ████   
+██      ██      ██   ██    ██    
+██      ███████ ██   ██    ██    
+*/
+
+/* Play Page Styles
+––––––––––––––––––––––––––––––––––––––––––––––––––
+Custom styles specific to the "Play" page layout and content.
+
+✅ Lightbox functionality is handled via Lightbox2 (in /lightbox2 folder)  
+✅ Rotate and other utility classes are already included in the base styles (this file)
+
+Use this section to style elements that are *unique to the Play page*.
+For common layout or effects, continue using the base utility classes
+to keep your styles reusable and consistent.
+*/
+
+.play-page {
+
+}
 /*
 ███████ ██   ██ ███████ ████████  ██████ ██   ██ ██████   ██████   ██████  ██   ██ 
 ██      ██  ██  ██         ██    ██      ██   ██ ██   ██ ██    ██ ██    ██ ██  ██  
