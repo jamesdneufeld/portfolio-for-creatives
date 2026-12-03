@@ -12,7 +12,7 @@
 .masonry-grid {
   transition: all 0.5s ease-in-out;
   column-gap: 2rem;
-  column-fill: initial;
+  column-fill: auto;
 }
 
 /* 📦 Masonry items
@@ -21,8 +21,8 @@
   */
 .masonry-item {
   margin-bottom: 2rem;
-  display: inline-block;
-  vertical-align: top;
+  column-gap: 2rem;
+  column-fill: auto;
 }
 
 /* 🖼️ Image hover effects
