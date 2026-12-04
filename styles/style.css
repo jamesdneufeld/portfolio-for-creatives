@@ -465,6 +465,10 @@ p {
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
 }
 
+.footer-text {
+  font-size: 0.825rem;
+}
+
 strong {
   font-weight: 700; /* Makes text bold */
 }
@@ -1118,6 +1122,7 @@ a.button:hover {
 .footer-item {
   line-height: 1.2; /* Consistent line height for footer items to improve spacing */
   margin-bottom: 0.25rem;
+  font-size: 0.825rem;
 }
 
 /* ------------------------------------ */
