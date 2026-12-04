@@ -933,6 +933,18 @@ a.button:hover {
   opacity: 1; /* Set opacity on hover */
 }
 
+.project-card {
+  background-color: var(--color-bg);
+}
+
+.project-card-title {
+  color: var(--color-text-primary);
+}
+
+.project-card-category {
+  color: var(--color-text-secondary);
+}
+
 .project-card-1 {
   background-color: var(--color-project-card-1);
 }
